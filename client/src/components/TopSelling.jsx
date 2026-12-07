@@ -11,7 +11,7 @@ export const topProducts = [
     oldPrice: 1150,
     save: 300,
     discount: 300,
-    image: "/src/assets/topselligp1.webp",
+    image: "/products/topselligp1.webp",
   },
   {
     id: "top-2",
@@ -20,7 +20,7 @@ export const topProducts = [
     oldPrice: 1200,
     save: 250,
     discount: 250,
-    image: "/src/assets/topselligp2.webp",
+    image: "/products/topselligp2.webp",
   },
   {
    id: "top-3",
@@ -29,7 +29,7 @@ export const topProducts = [
     oldPrice: 1100,
     save: 200,
     discount: 200,
-    image: "/src/assets/topselligp3.webp",
+    image: "/products/topselligp3.webp",
   },
   {
     id: "top-4",
@@ -38,7 +38,7 @@ export const topProducts = [
     oldPrice: 1050,
     save: 300,
     discount: 300,
-    image: "/src/assets/topselligp4.webp",
+    image: "/products/topselligp4.webp",
   },
 ];
 
